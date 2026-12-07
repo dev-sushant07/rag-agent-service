@@ -1,0 +1,19 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+      - run: docker compose up -d --build --wait
+      - name: smoke + eval
+        run: |
+          curl -sf localhost:8000/health
+          python eval/run_eval.py | tee eval.txt
+          curl -s -XPOST localhost:8000/ask -H 'content-type: application/json' -d '{"question":"what is a circuit breaker"}'
+      - if: failure()
+        run: docker compose logs | tail -40

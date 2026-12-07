@@ -1,0 +1,12 @@
+[
+ {"q":"how does a token bucket limiter work","gold":"d1"},
+ {"q":"cosine distance search in postgres","gold":"d2"},
+ {"q":"retry payment without double charge","gold":"d3"},
+ {"q":"stop calling a failing service","gold":"d4"},
+ {"q":"how are kafka partitions split between consumers","gold":"d5"},
+ {"q":"revoke refresh tokens jwt","gold":"d6"},
+ {"q":"why do indexes slow down writes","gold":"d7"},
+ {"q":"switch traffic between two identical environments","gold":"d8"},
+ {"q":"agent as graph of nodes with shared state","gold":"d9"},
+ {"q":"publish events in same transaction as database write","gold":"d10"}
+]

@@ -1,0 +1,10 @@
+{"id":"d1","text":"Token bucket rate limiting refills tokens at a fixed rate and rejects requests when the bucket is empty."}
+{"id":"d2","text":"pgvector adds a vector column type to PostgreSQL and supports cosine distance search with the <=> operator."}
+{"id":"d3","text":"Idempotency keys let a client retry a payment request safely without charging the customer twice."}
+{"id":"d4","text":"A circuit breaker stops calling a failing downstream service and fails fast until a cooldown expires."}
+{"id":"d5","text":"Kafka consumer groups split topic partitions across consumers so each message is processed once per group."}
+{"id":"d6","text":"JWT access tokens are short lived and signed; refresh tokens are stored server side so they can be revoked."}
+{"id":"d7","text":"Database indexes speed up reads but slow down writes because every insert must also update the index."}
+{"id":"d8","text":"Blue green deployment runs two identical environments and switches traffic after the new one passes health checks."}
+{"id":"d9","text":"LangGraph models an agent as a graph of nodes that pass a shared state, enabling loops and branching."}
+{"id":"d10","text":"The outbox pattern writes events to a database table in the same transaction and publishes them asynchronously."}
